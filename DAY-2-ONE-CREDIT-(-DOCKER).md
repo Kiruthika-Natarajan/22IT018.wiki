@@ -110,21 +110,21 @@ for viewing container
 ![Screenshot 2025-03-01 140046](https://github.com/user-attachments/assets/22c9aa33-36d7-4ad2-b52d-1f6976f9bac4)
 
 ----------------------------------------------------------------------------------------------------------------
-**# CREATING APPLICATION**
-## **# INSTALL PYTHON AND CHECK VERSION **
+# CREATING APPLICATION
+##  INSTALL PYTHON AND CHECK VERSION 
 ## `python -V` 
 
 ![Screenshot 2025-03-01 144942](https://github.com/user-attachments/assets/db089aad-20de-428e-8f4e-c12c02ffd164)
 
-**## `pip install flask`**
+##  `pip install flask`
 
 ![Screenshot 2025-03-01 145112](https://github.com/user-attachments/assets/3f57bc9d-4f1e-44ff-b2aa-f59d2ce4f62c)
 
-**# WRITE THE CODE**
+##  WRITE THE CODE
 
 ![Screenshot 2025-03-01 145247](https://github.com/user-attachments/assets/a71da60f-18ea-4215-978a-caab3d7430c0)
 
-**# RUN THE CODE**
+## # RUN THE CODE
 
 ![Screenshot 2025-03-01 145357](https://github.com/user-attachments/assets/97c44670-f5dd-429e-8155-36480380180f)
 
