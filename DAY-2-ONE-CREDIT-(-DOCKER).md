@@ -64,6 +64,47 @@ for deleting container
 
 ![Screenshot 2025-03-01 114616](https://github.com/user-attachments/assets/0c3af0fb-bb34-4e4b-a5fa-c2cd5b07280f)
 
+**`docker pull docker/getting-started`**
+
+![Screenshot 2025-03-01 120027](https://github.com/user-attachments/assets/85f8d9da-4027-4a56-ba09-52e5c5155946)
+
+**`docker images / docker image ls`**
+
+![Screenshot 2025-03-01 120011](https://github.com/user-attachments/assets/5fa01f58-0c91-491f-b288-c4b0d12d3efb)
+
+**`docker run docker/getting-started`**
+
+
+![Screenshot 2025-03-01 120428](https://github.com/user-attachments/assets/3c0dbb97-2977-4dcd-b34e-044c0384b3e3)
+
+it is running in foreground
+
+**`docker run -d docker/getting-started`**
+
+for running in background
+
+![Screenshot 2025-03-01 121404](https://github.com/user-attachments/assets/ab30580b-dfc7-4ff4-983e-4846bd5b3a3a)
+
+**`docker ps`**
+
+for viewing container 
+
+![image](https://github.com/user-attachments/assets/cef4fdef-d30b-412e-b600-e117f02d85ed)
+
+**`docker run -d -p 18:80 docker/getting-started`**
+
+-p host_port : container_port
+
+-p 18 : 80 
+
+![Screenshot 2025-03-01 123052](https://github.com/user-attachments/assets/458ebac1-5b3c-45d2-9664-b5f913942e9c)
+
+![Screenshot 2025-03-01 123328](https://github.com/user-attachments/assets/e551b79d-38d7-4465-a899-e29975490b44)
+
+
+
+
+
 
 
 
