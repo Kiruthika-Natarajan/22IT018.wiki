@@ -124,7 +124,7 @@
 
 ![Screenshot 2025-03-01 145247](https://github.com/user-attachments/assets/a71da60f-18ea-4215-978a-caab3d7430c0)
 
-## # RUN THE CODE
+## RUN THE CODE
 
 ![Screenshot 2025-03-01 145357](https://github.com/user-attachments/assets/97c44670-f5dd-429e-8155-36480380180f)
 
