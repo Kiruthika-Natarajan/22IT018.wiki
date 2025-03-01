@@ -93,9 +93,9 @@ for viewing container
 
 # **`docker run -d -p 18:80 docker/getting-started`**
 
--p host_port : container_port
+## -p host_port : container_port
 
--p 18 : 80 
+## -p 18 : 80 
 
 ![Screenshot 2025-03-01 123052](https://github.com/user-attachments/assets/458ebac1-5b3c-45d2-9664-b5f913942e9c)
 
