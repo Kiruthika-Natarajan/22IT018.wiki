@@ -58,6 +58,13 @@ for listing containers
 
 ![Screenshot 2025-03-01 114104](https://github.com/user-attachments/assets/42bc563b-a101-42ab-8518-7509bc69a22c)
 
+**`docker rm <container_id>`**
+
+for deleting container
+
+![Screenshot 2025-03-01 114616](https://github.com/user-attachments/assets/0c3af0fb-bb34-4e4b-a5fa-c2cd5b07280f)
+
+
 
 
 
